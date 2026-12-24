@@ -1,0 +1,3 @@
+# 00 Three stages: run with --all to see tokens, AST and output
+x := 3 + 4 * 2      # multiply first, then add
+say "x =", x

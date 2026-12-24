@@ -1,0 +1,22 @@
+# 02 Conditions: if / else if / else
+
+score := 78
+
+if score >= 90 {
+    say "A"
+} else if score >= 80 {
+    say "B"
+} else if score >= 70 {
+    say "C"
+} else {
+    say "keep going"
+}
+
+age := 20
+student := true
+if age >= 18 and student {
+    say "adult student"
+}
+if not (age < 18) or false {
+    say "not a child"
+}

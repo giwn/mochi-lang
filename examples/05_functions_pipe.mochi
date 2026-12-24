@@ -1,0 +1,29 @@
+# 05 Extra features: functions fn / give, and chain calls |>
+
+fn square(x) {
+    give x * x
+}
+
+fn add(a, b) {
+    give a + b
+}
+
+# recursion
+fn fact(n) {
+    if n <= 1 {
+        give 1
+    }
+    give n * fact(n - 1)
+}
+
+say "square(7) =", square(7)
+say "fact(5) =", fact(5)
+
+# |> passes the left value as the first argument of the function on the right
+# 3 |> square |> add(1)   is the same as   add(square(3), 1)
+say "3 |> square |> add(1) =", 3 |> square |> add(1)
+
+scores := [70, 95, 60, 88]
+say "sorted, reversed:", scores |> sort |> reverse
+say "best:", scores |> max
+say "loud:", "mochi" |> upper

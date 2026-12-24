@@ -1,0 +1,10 @@
+# 06 Compared with C: the same program (the C version is on slide 2)
+total := 0
+for i in 2..10 by 2 {
+    total += i
+}
+if total > 20 {
+    say "big", total
+} else {
+    say "small", total
+}

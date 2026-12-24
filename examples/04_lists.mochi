@@ -1,0 +1,26 @@
+# 04 Extra feature: List (array)
+
+nums := [5, 3, 8, 1]
+say "nums =", nums
+say "first =", nums[0], "last =", nums[-1]
+
+nums << 10               # << appends to the end
+nums[1] = 30             # change one item
+say "after =", nums
+
+say "len =", len(nums), "sum =", sum(nums), "max =", max(nums)
+
+# for can walk through a list directly
+total := 0
+for x in nums {
+    total += x
+}
+say "total by loop =", total
+
+evens := 2..10 by 2      # a range is itself a list
+say "evens =", evens
+
+flavors := ["sesame", "peanut", "matcha"]
+for f in flavors {
+    say "I like", f
+}

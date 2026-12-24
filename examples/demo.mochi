@@ -1,0 +1,44 @@
+# demo.mochi  -  Mochi shop checkout (all features together)
+
+menu   := ["sesame", "peanut", "matcha", "taro"]
+prices := [25, 20, 35, 30]
+
+/* What the customer ordered, by menu number:
+   0 = sesame, 1 = peanut, 2 = matcha, 3 = taro */
+order := [0, 2, 2, 3]
+order << 1                       # one more peanut
+order << 3
+fn line_price(i) {
+    give prices[i]
+}
+
+say "===== Mochi Shop ====="
+total := 0
+for i in order {
+    p := line_price(i)
+    say "-", menu[i], ":", p
+    total += p
+}
+say "items:", len(order), "total:", total
+
+# 10% off when the total is 120 or more
+if total >= 120 {
+    total = total * 9 / 10
+    say "discount! pay", total
+} else {
+    say "pay", total
+}
+
+# one * for each free gift (new syntax repeat)
+bonus := len(order) / 2 |> int
+stars := ""
+repeat bonus {
+    stars = stars + "*"
+}
+say "free gifts:", bonus, stars
+
+# count down before calling the order
+for n in 3..1 {
+    say "calling in", n
+}
+say "order ready!"

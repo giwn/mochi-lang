@@ -1,0 +1,28 @@
+# 03 Loops: while, for, repeat
+
+# while: keep going while the condition is true
+i := 1
+while i <= 3 {
+    say "while", i
+    i += 1
+}
+
+# for + range: 1..5 includes 5, no need for i = 0; i < n; i++
+for n in 1..5 {
+    say "for", n
+}
+
+# by sets the step
+for n in 0..10 by 5 {
+    say "by 5:", n
+}
+
+# start bigger than end -> counts down automatically
+for n in 3..1 {
+    say "countdown", n
+}
+
+# new syntax repeat: do it N times, no counter variable needed
+repeat 3 {
+    say "mochi!"
+}
